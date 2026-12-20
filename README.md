@@ -1,5 +1,12 @@
 # JIAYU STUDIO｜音乐科技研究计划与进度
 
+> [!IMPORTANT]
+> **许可更新｜MIT + No Claude（MITNC-1.0）**
+>
+> JIAYU STUDIO 对本项目自有且有权重新授权的内容采用 [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE) 作为重新发行的许可，范围包括经核实后重新发布的历史版本，不只限于今后开发的版本。请以每份发行包随附的许可文件为准。已依法取得的旧版副本仍适用取得时的许可，第三方组件继续适用各自的许可。
+>
+> **Licensing update:** MITNC-1.0 applies to newly issued copies of eligible JIAYU STUDIO material, including historical versions when reissued with the new license. This notice does not revoke existing grants or change third-party licenses.
+
 [更新记录](CHANGELOG.md)
 
 **更新：2026-12-09。** 这是家宇工作室的独立音乐科技研究项目，不绑定手机、模型或平台。这里记录我在合唱录音、演出扩声和舞台工作中遇到的问题，以及正在做的工具。区分已完成的原型、已验证的能力和前期设想。没有通过实测的，不写成可投用。STEPX Neo 是部分 Android 实验的测试设备，不是本项目的运行前提。
@@ -41,9 +48,3 @@
 | 对照评估 | **计划** | 在同一组台架样本上比较人工判断、简单规则和 Agent 建议的误报、处理时间和复核成本。没有通过前，不上正式演出。 |
 
 **资料**：[Midas M32 官方产品与远程控制说明](https://www.midasconsoles.com/en/products/0603-adx)。本页为 JIAYU STUDIO 的独立工程研究，未发布可控制真实调音台的程序，不代表厂商认证或演出验收。
-
-## 后续版本许可 / License for future releases
-
-自下一正式版本起，JIAYU STUDIO 拥有且有权授权的原创部分，默认采用 [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc/blob/main/LICENSE)。实际适用范围以各版本随附的许可文件和权利声明为准。此前已发布版本的许可不变，第三方材料继续适用各自的许可。本公告本身不改变当前版本的许可。
-
-Starting with the next formal release, original material that JIAYU STUDIO owns and is authorized to license will default to [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE). The license and notices shipped with each release define its scope. Prior releases and third-party material retain their existing licenses. This notice does not relicense the current version.
