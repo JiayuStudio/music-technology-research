@@ -41,3 +41,9 @@
 | 对照评估 | **计划** | 在同一组台架样本上比较人工判断、简单规则和 Agent 建议的误报、处理时间和复核成本。没有通过前，不上正式演出。 |
 
 **资料**：[Midas M32 官方产品与远程控制说明](https://www.midasconsoles.com/en/products/0603-adx)。本页为 JIAYU STUDIO 的独立工程研究，未发布可控制真实调音台的程序，不代表厂商认证或演出验收。
+
+## 后续版本许可 / License for future releases
+
+自下一正式版本起，JIAYU STUDIO 拥有且有权授权的原创部分，默认采用 [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc/blob/main/LICENSE)。实际适用范围以各版本随附的许可文件和权利声明为准。此前已发布版本的许可不变，第三方材料继续适用各自的许可。本公告本身不改变当前版本的许可。
+
+Starting with the next formal release, original material that JIAYU STUDIO owns and is authorized to license will default to [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE). The license and notices shipped with each release define its scope. Prior releases and third-party material retain their existing licenses. This notice does not relicense the current version.
